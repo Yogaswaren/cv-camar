@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/galeri-proyek", "destination": "/galeri-proyek/index.html" },
+    { "source": "/kontak", "destination": "/kontak/index.html" },
+    { "source": "/admin", "destination": "/index.html" },
+    { "source": "/((?!assets/|favicon\\.svg).*)", "destination": "/index.html" }
+  ]
+}

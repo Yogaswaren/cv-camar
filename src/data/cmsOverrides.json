@@ -1,0 +1,1282 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-27T08:58:17.999Z",
+  "services": [
+    {
+      "id": "asphalt-hotmix",
+      "title": "Pengaspalan hotmix",
+      "metaCode": "01 / HOTMIX",
+      "summary": "Pelapisan permukaan menggunakan campuran aspal panas untuk kebutuhan jalan dan area kendaraan.",
+      "detailText": "Pekerjaan perkerasan menggunakan campuran aspal panas. Informasi seperti kondisi dasar, ketebalan rencana, luas area, dan penggunaan jalan perlu dievaluasi sebelum penawaran.",
+      "iconGlyph": "▰▰▰",
+      "imageAlt": "Ilustrasi alat penghampar aspal hotmix berwarna oranye."
+    },
+    {
+      "id": "paving-block",
+      "title": "Paving block",
+      "metaCode": "02 / PAVING",
+      "summary": "Pemasangan perkerasan modular untuk area parkir, halaman, akses lingkungan, dan area luar bangunan.",
+      "detailText": "Pekerjaan perkerasan dengan elemen paving modular. Perlu mempertimbangkan beban kendaraan, susunan lapisan dasar, elevasi, dan drainase area.",
+      "iconGlyph": "▦",
+      "isBricks": true,
+      "imageAlt": "Ilustrasi paving block abu-abu dengan palu karet oranye."
+    }
+  ],
+  "photos": [
+    {
+      "id": "foto-1795769842231-1",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 005",
+      "image": "/assets/uploads/1795769842228-56zt-whatsapp-image-2026-11-26-at-15-53-44.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 005 - WhatsApp Image 2026 11 26 at 15.53.44",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769842422-2",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 006",
+      "image": "/assets/uploads/1795769842414-l59u-whatsapp-image-2026-11-26-at-15-52-44.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 006 - WhatsApp Image 2026 11 26 at 15.52.44",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769842561-3",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 007",
+      "image": "/assets/uploads/1795769842558-j6e8-whatsapp-image-2026-11-26-at-15-52-48.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 007 - WhatsApp Image 2026 11 26 at 15.52.48",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769842700-4",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 008",
+      "image": "/assets/uploads/1795769842695-lxmd-whatsapp-image-2026-11-26-at-15-52-49.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 008 - WhatsApp Image 2026 11 26 at 15.52.49",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769842832-5",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 009",
+      "image": "/assets/uploads/1795769842829-my51-whatsapp-image-2026-11-26-at-15-53-44-1.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 009 - WhatsApp Image 2026 11 26 at 15.53.44 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843037-6",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 010",
+      "image": "/assets/uploads/1795769843032-doii-whatsapp-image-2026-11-26-at-15-52-47.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 010 - WhatsApp Image 2026 11 26 at 15.52.47",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843218-7",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 011",
+      "image": "/assets/uploads/1795769843216-2dzt-whatsapp-image-2026-11-26-at-15-52-48-1.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 011 - WhatsApp Image 2026 11 26 at 15.52.48 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843342-8",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 012",
+      "image": "/assets/uploads/1795769843337-yqc1-whatsapp-image-2026-11-26-at-15-52-48-2.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 012 - WhatsApp Image 2026 11 26 at 15.52.48 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843522-9",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 013",
+      "image": "/assets/uploads/1795769843519-khcj-whatsapp-image-2026-11-26-at-15-52-45-2.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 013 - WhatsApp Image 2026 11 26 at 15.52.45 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843697-10",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 014",
+      "image": "/assets/uploads/1795769843692-h4in-whatsapp-image-2026-11-26-at-15-52-45.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 014 - WhatsApp Image 2026 11 26 at 15.52.45",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769843846-11",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 015",
+      "image": "/assets/uploads/1795769843843-0y1j-whatsapp-image-2026-11-26-at-15-51-45-3.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Dokumentasi lapangan 015 - WhatsApp Image 2026 11 26 at 15.51.45 (3)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769844047-12",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 016",
+      "image": "/assets/uploads/1795769844039-eix6-whatsapp-image-2026-11-26-at-15-51-45.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Dokumentasi lapangan 016 - WhatsApp Image 2026 11 26 at 15.51.45",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769844260-13",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 017",
+      "image": "/assets/uploads/1795769844256-9y7g-whatsapp-image-2026-11-26-at-15-52-45-1.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 017 - WhatsApp Image 2026 11 26 at 15.52.45 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845010-17",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 021",
+      "image": "/assets/uploads/1795769845006-4ace-whatsapp-image-2026-11-26-at-15-50-20.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 021 - WhatsApp Image 2026 11 26 at 15.50.20",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845283-18",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 022",
+      "image": "/assets/uploads/1795769845277-3uav-whatsapp-image-2026-11-26-at-15-50-21.webp",
+      "width": 1112,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 022 - WhatsApp Image 2026 11 26 at 15.50.21",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845495-19",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 023",
+      "image": "/assets/uploads/1795769845492-2l3w-whatsapp-image-2026-11-26-at-15-50-19-2.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 023 - WhatsApp Image 2026 11 26 at 15.50.19 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845661-20",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 024",
+      "image": "/assets/uploads/1795769845655-83d8-whatsapp-image-2026-11-26-at-15-50-19.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Dokumentasi lapangan 024 - WhatsApp Image 2026 11 26 at 15.50.19",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845840-21",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 025",
+      "image": "/assets/uploads/1795769845838-xqhf-whatsapp-image-2026-11-26-at-15-50-20-1.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 025 - WhatsApp Image 2026 11 26 at 15.50.20 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769845963-22",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 026",
+      "image": "/assets/uploads/1795769845956-imka-whatsapp-image-2026-11-26-at-15-47-55-1.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 026 - WhatsApp Image 2026 11 26 at 15.47.55 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846106-23",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 027",
+      "image": "/assets/uploads/1795769846103-l73v-whatsapp-image-2026-11-26-at-15-47-55.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 027 - WhatsApp Image 2026 11 26 at 15.47.55",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846340-24",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 028",
+      "image": "/assets/uploads/1795769846333-quii-whatsapp-image-2026-11-26-at-15-50-19-1.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 028 - WhatsApp Image 2026 11 26 at 15.50.19 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846473-25",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 029",
+      "image": "/assets/uploads/1795769846470-9quf-whatsapp-image-2026-11-26-at-15-47-52-1.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 029 - WhatsApp Image 2026 11 26 at 15.47.52 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846612-26",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 030",
+      "image": "/assets/uploads/1795769846605-3m0d-whatsapp-image-2026-11-26-at-15-47-52.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 030 - WhatsApp Image 2026 11 26 at 15.47.52",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846749-27",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 031",
+      "image": "/assets/uploads/1795769846745-zu82-whatsapp-image-2026-11-26-at-15-47-53.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 031 - WhatsApp Image 2026 11 26 at 15.47.53",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769846877-28",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 032",
+      "image": "/assets/uploads/1795769846871-rila-whatsapp-image-2026-11-26-at-15-47-54.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 032 - WhatsApp Image 2026 11 26 at 15.47.54",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847000-29",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 033",
+      "image": "/assets/uploads/1795769846996-bi2y-whatsapp-image-2026-11-26-at-15-47-50.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 033 - WhatsApp Image 2026 11 26 at 15.47.50",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847119-30",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 034",
+      "image": "/assets/uploads/1795769847113-62et-whatsapp-image-2026-11-26-at-15-47-51-1.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 034 - WhatsApp Image 2026 11 26 at 15.47.51 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847236-31",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 035",
+      "image": "/assets/uploads/1795769847233-298u-whatsapp-image-2026-11-26-at-15-47-51.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 035 - WhatsApp Image 2026 11 26 at 15.47.51",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847379-32",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 036",
+      "image": "/assets/uploads/1795769847371-aojr-whatsapp-image-2026-11-26-at-15-47-49.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 036 - WhatsApp Image 2026 11 26 at 15.47.49",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847536-33",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 037",
+      "image": "/assets/uploads/1795769847532-uv73-whatsapp-image-2026-11-26-at-15-47-50-1.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 037 - WhatsApp Image 2026 11 26 at 15.47.50 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847684-34",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 038",
+      "image": "/assets/uploads/1795769847677-bzrw-whatsapp-image-2026-11-26-at-15-47-50-2.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 038 - WhatsApp Image 2026 11 26 at 15.47.50 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769847804-35",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 039",
+      "image": "/assets/uploads/1795769847800-zcdr-whatsapp-image-2026-11-26-at-15-47-15.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 039 - WhatsApp Image 2026 11 26 at 15.47.15",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848049-36",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 040",
+      "image": "/assets/uploads/1795769848041-94en-whatsapp-image-2026-11-26-at-15-47-16-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 040 - WhatsApp Image 2026 11 26 at 15.47.16 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848300-37",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 041",
+      "image": "/assets/uploads/1795769848296-cvvj-whatsapp-image-2026-11-26-at-15-47-16.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 041 - WhatsApp Image 2026 11 26 at 15.47.16",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848543-38",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 042",
+      "image": "/assets/uploads/1795769848535-ts9o-whatsapp-image-2026-11-26-at-15-47-13.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 042 - WhatsApp Image 2026 11 26 at 15.47.13",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848669-39",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 043",
+      "image": "/assets/uploads/1795769848663-bnki-whatsapp-image-2026-11-26-at-15-47-14-1.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 043 - WhatsApp Image 2026 11 26 at 15.47.14 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848786-40",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 044",
+      "image": "/assets/uploads/1795769848780-m8ji-whatsapp-image-2026-11-26-at-15-47-14-2.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 044 - WhatsApp Image 2026 11 26 at 15.47.14 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769848903-41",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 045",
+      "image": "/assets/uploads/1795769848899-2fn2-whatsapp-image-2026-11-26-at-15-47-14.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 045 - WhatsApp Image 2026 11 26 at 15.47.14",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769849226-42",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 046",
+      "image": "/assets/uploads/1795769849218-7ut1-whatsapp-image-2026-11-26-at-15-46-48.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 046 - WhatsApp Image 2026 11 26 at 15.46.48",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769849344-43",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 047",
+      "image": "/assets/uploads/1795769849339-x6y0-whatsapp-image-2026-11-26-at-15-47-12.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 047 - WhatsApp Image 2026 11 26 at 15.47.12",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769849476-44",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 048",
+      "image": "/assets/uploads/1795769849468-wms4-whatsapp-image-2026-11-26-at-15-47-13-1.webp",
+      "width": 1040,
+      "height": 780,
+      "alt": "Dokumentasi lapangan 048 - WhatsApp Image 2026 11 26 at 15.47.13 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769849731-45",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 049",
+      "image": "/assets/uploads/1795769849717-jvoc-whatsapp-image-2026-11-26-at-15-47-13-2.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 049 - WhatsApp Image 2026 11 26 at 15.47.13 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769850079-46",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 050",
+      "image": "/assets/uploads/1795769850071-mke2-whatsapp-image-2026-11-26-at-15-46-47.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 050 - WhatsApp Image 2026 11 26 at 15.46.47",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769850276-47",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 051",
+      "image": "/assets/uploads/1795769850272-9v44-whatsapp-image-2026-11-26-at-15-46-48-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 051 - WhatsApp Image 2026 11 26 at 15.46.48 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769850539-48",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 052",
+      "image": "/assets/uploads/1795769850529-swz2-whatsapp-image-2026-11-26-at-15-46-47-2.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 052 - WhatsApp Image 2026 11 26 at 15.46.47 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769850849-49",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 053",
+      "image": "/assets/uploads/1795769850843-2ybx-whatsapp-image-2026-11-26-at-15-46-46.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 053 - WhatsApp Image 2026 11 26 at 15.46.46",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769851177-50",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 054",
+      "image": "/assets/uploads/1795769851146-6437-whatsapp-image-2026-11-26-at-15-46-47-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 054 - WhatsApp Image 2026 11 26 at 15.46.47 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769851477-51",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 055",
+      "image": "/assets/uploads/1795769851454-5xyu-whatsapp-image-2026-11-26-at-15-46-45.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 055 - WhatsApp Image 2026 11 26 at 15.46.45",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769851774-52",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 056",
+      "image": "/assets/uploads/1795769851759-uidc-whatsapp-image-2026-11-26-at-15-46-45-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 056 - WhatsApp Image 2026 11 26 at 15.46.45 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769852048-53",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 057",
+      "image": "/assets/uploads/1795769852042-9wy2-whatsapp-image-2026-11-26-at-15-46-45-2.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 057 - WhatsApp Image 2026 11 26 at 15.46.45 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769852277-54",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 058",
+      "image": "/assets/uploads/1795769852270-937n-whatsapp-image-2026-11-26-at-15-46-43.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 058 - WhatsApp Image 2026 11 26 at 15.46.43",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769852600-55",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 059",
+      "image": "/assets/uploads/1795769852594-n4ux-whatsapp-image-2026-11-26-at-15-46-44.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 059 - WhatsApp Image 2026 11 26 at 15.46.44",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769852898-56",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 060",
+      "image": "/assets/uploads/1795769852890-3mrk-whatsapp-image-2026-11-26-at-15-46-41.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 060 - WhatsApp Image 2026 11 26 at 15.46.41",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769853203-57",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 061",
+      "image": "/assets/uploads/1795769853198-pq5i-whatsapp-image-2026-11-26-at-15-46-43-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 061 - WhatsApp Image 2026 11 26 at 15.46.43 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769853457-58",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 062",
+      "image": "/assets/uploads/1795769853450-k7mg-whatsapp-image-2026-11-26-at-15-46-39.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 062 - WhatsApp Image 2026 11 26 at 15.46.39",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769853709-59",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 063",
+      "image": "/assets/uploads/1795769853704-7agf-whatsapp-image-2026-11-26-at-15-46-40.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 063 - WhatsApp Image 2026 11 26 at 15.46.40",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769853885-60",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 064",
+      "image": "/assets/uploads/1795769853879-r90p-whatsapp-image-2026-11-26-at-16-01-48.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 064 - WhatsApp Image 2026 11 26 at 16.01.48",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854032-61",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 065",
+      "image": "/assets/uploads/1795769854028-ix1a-whatsapp-image-2026-11-26-at-16-01-50.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 065 - WhatsApp Image 2026 11 26 at 16.01.50",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854190-62",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 066",
+      "image": "/assets/uploads/1795769854183-0qaj-whatsapp-image-2026-11-26-at-16-01-51-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 066 - WhatsApp Image 2026 11 26 at 16.01.51 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854400-63",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 067",
+      "image": "/assets/uploads/1795769854394-90f0-whatsapp-image-2026-11-26-at-16-01-51.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 067 - WhatsApp Image 2026 11 26 at 16.01.51",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854606-64",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 068",
+      "image": "/assets/uploads/1795769854600-fzzf-whatsapp-image-2026-11-26-at-16-01-38-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 068 - WhatsApp Image 2026 11 26 at 16.01.38 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854773-65",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 069",
+      "image": "/assets/uploads/1795769854768-hmc7-whatsapp-image-2026-11-26-at-16-01-38.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 069 - WhatsApp Image 2026 11 26 at 16.01.38",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769854928-66",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 070",
+      "image": "/assets/uploads/1795769854921-s30j-whatsapp-image-2026-11-26-at-16-01-39.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 070 - WhatsApp Image 2026 11 26 at 16.01.39",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769855112-67",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 071",
+      "image": "/assets/uploads/1795769855108-2i7j-whatsapp-image-2026-11-26-at-16-01-40.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 071 - WhatsApp Image 2026 11 26 at 16.01.40",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769855317-68",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 072",
+      "image": "/assets/uploads/1795769855310-pcu5-whatsapp-image-2026-11-26-at-16-01-41.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 072 - WhatsApp Image 2026 11 26 at 16.01.41",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769855491-69",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 073",
+      "image": "/assets/uploads/1795769855486-lr8j-whatsapp-image-2026-11-26-at-16-01-44.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 073 - WhatsApp Image 2026 11 26 at 16.01.44",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769855701-70",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 074",
+      "image": "/assets/uploads/1795769855693-qono-whatsapp-image-2026-11-26-at-16-01-31-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 074 - WhatsApp Image 2026 11 26 at 16.01.31 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769855914-71",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 075",
+      "image": "/assets/uploads/1795769855909-xryo-whatsapp-image-2026-11-26-at-16-01-31.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 075 - WhatsApp Image 2026 11 26 at 16.01.31",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856077-72",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 076",
+      "image": "/assets/uploads/1795769856070-bmit-whatsapp-image-2026-11-26-at-16-01-32.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 076 - WhatsApp Image 2026 11 26 at 16.01.32",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856275-73",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 077",
+      "image": "/assets/uploads/1795769856268-ju3w-whatsapp-image-2026-11-26-at-16-01-37-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 077 - WhatsApp Image 2026 11 26 at 16.01.37 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856465-74",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 078",
+      "image": "/assets/uploads/1795769856458-b1o8-whatsapp-image-2026-11-26-at-16-01-37.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 078 - WhatsApp Image 2026 11 26 at 16.01.37",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856638-75",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 079",
+      "image": "/assets/uploads/1795769856633-d8qt-whatsapp-image-2026-11-26-at-15-57-39-2.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 079 - WhatsApp Image 2026 11 26 at 15.57.39 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856805-76",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 080",
+      "image": "/assets/uploads/1795769856798-c9jc-whatsapp-image-2026-11-26-at-15-57-39-3.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 080 - WhatsApp Image 2026 11 26 at 15.57.39 (3)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769856973-77",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 081",
+      "image": "/assets/uploads/1795769856968-hbls-whatsapp-image-2026-11-26-at-15-57-39.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 081 - WhatsApp Image 2026 11 26 at 15.57.39",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769857131-78",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 082",
+      "image": "/assets/uploads/1795769857123-zlvr-whatsapp-image-2026-11-26-at-16-01-23.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Dokumentasi lapangan 082 - WhatsApp Image 2026 11 26 at 16.01.23",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769857304-79",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 083",
+      "image": "/assets/uploads/1795769857300-dxxq-whatsapp-image-2026-11-26-at-16-01-30.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 083 - WhatsApp Image 2026 11 26 at 16.01.30",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769857457-80",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 084",
+      "image": "/assets/uploads/1795769857449-nz6n-whatsapp-image-2026-11-26-at-15-57-37-3.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 084 - WhatsApp Image 2026 11 26 at 15.57.37 (3)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769857639-81",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 085",
+      "image": "/assets/uploads/1795769857634-e8t9-whatsapp-image-2026-11-26-at-15-57-37.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 085 - WhatsApp Image 2026 11 26 at 15.57.37",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769857825-82",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 086",
+      "image": "/assets/uploads/1795769857815-fagx-whatsapp-image-2026-11-26-at-15-57-38-1.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 086 - WhatsApp Image 2026 11 26 at 15.57.38 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858024-83",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 087",
+      "image": "/assets/uploads/1795769858020-cp3q-whatsapp-image-2026-11-26-at-15-57-38-2.webp",
+      "width": 810,
+      "height": 1440,
+      "alt": "Dokumentasi lapangan 087 - WhatsApp Image 2026 11 26 at 15.57.38 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858172-84",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 088",
+      "image": "/assets/uploads/1795769858163-lzuv-whatsapp-image-2026-11-26-at-15-57-38.webp",
+      "width": 810,
+      "height": 1440,
+      "alt": "Dokumentasi lapangan 088 - WhatsApp Image 2026 11 26 at 15.57.38",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858329-85",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 089",
+      "image": "/assets/uploads/1795769858323-ulg7-whatsapp-image-2026-11-26-at-15-57-39-1.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 089 - WhatsApp Image 2026 11 26 at 15.57.39 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858512-86",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 090",
+      "image": "/assets/uploads/1795769858503-o20o-whatsapp-image-2026-11-26-at-15-57-36-1.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 090 - WhatsApp Image 2026 11 26 at 15.57.36 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858688-87",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 091",
+      "image": "/assets/uploads/1795769858675-erti-whatsapp-image-2026-11-26-at-15-57-36-2.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 091 - WhatsApp Image 2026 11 26 at 15.57.36 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858851-88",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 092",
+      "image": "/assets/uploads/1795769858843-2ubl-whatsapp-image-2026-11-26-at-15-57-36.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 092 - WhatsApp Image 2026 11 26 at 15.57.36",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769858990-89",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 093",
+      "image": "/assets/uploads/1795769858985-15b4-whatsapp-image-2026-11-26-at-15-57-37-1.webp",
+      "width": 810,
+      "height": 1440,
+      "alt": "Dokumentasi lapangan 093 - WhatsApp Image 2026 11 26 at 15.57.37 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769859139-90",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 094",
+      "image": "/assets/uploads/1795769859132-5pxg-whatsapp-image-2026-11-26-at-15-57-37-2.webp",
+      "width": 1440,
+      "height": 810,
+      "alt": "Dokumentasi lapangan 094 - WhatsApp Image 2026 11 26 at 15.57.37 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769859552-91",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 095",
+      "image": "/assets/uploads/1795769859547-y3jl-whatsapp-image-2026-11-26-at-15-57-34.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 095 - WhatsApp Image 2026 11 26 at 15.57.34",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769859703-92",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 096",
+      "image": "/assets/uploads/1795769859696-mbc3-whatsapp-image-2026-11-26-at-15-57-35-1.webp",
+      "width": 810,
+      "height": 1440,
+      "alt": "Dokumentasi lapangan 096 - WhatsApp Image 2026 11 26 at 15.57.35 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769859901-93",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 097",
+      "image": "/assets/uploads/1795769859895-a6an-whatsapp-image-2026-11-26-at-15-57-35.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 097 - WhatsApp Image 2026 11 26 at 15.57.35",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769860452-94",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 098",
+      "image": "/assets/uploads/1795769860436-ht7e-whatsapp-image-2026-11-26-at-15-57-33.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 098 - WhatsApp Image 2026 11 26 at 15.57.33",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769860645-95",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 099",
+      "image": "/assets/uploads/1795769860640-qpvw-whatsapp-image-2026-11-26-at-15-57-34-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 099 - WhatsApp Image 2026 11 26 at 15.57.34 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769861208-96",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 100",
+      "image": "/assets/uploads/1795769861192-ky1x-whatsapp-image-2026-11-26-at-15-57-33-2.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 100 - WhatsApp Image 2026 11 26 at 15.57.33 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769861697-97",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 101",
+      "image": "/assets/uploads/1795769861684-eh72-whatsapp-image-2026-11-26-at-15-57-33-1.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 101 - WhatsApp Image 2026 11 26 at 15.57.33 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769862150-98",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 102",
+      "image": "/assets/uploads/1795769862134-jsy8-whatsapp-image-2026-11-26-at-15-57-32.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 102 - WhatsApp Image 2026 11 26 at 15.57.32",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769862591-99",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 103",
+      "image": "/assets/uploads/1795769862576-2x1i-whatsapp-image-2026-11-26-at-15-57-32-1.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 103 - WhatsApp Image 2026 11 26 at 15.57.32 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769863166-100",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 104",
+      "image": "/assets/uploads/1795769863157-wq6v-whatsapp-image-2026-11-26-at-15-57-31.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 104 - WhatsApp Image 2026 11 26 at 15.57.31",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769863655-101",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 105",
+      "image": "/assets/uploads/1795769863650-cs51-whatsapp-image-2026-11-26-at-15-57-31-1.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 105 - WhatsApp Image 2026 11 26 at 15.57.31 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769864180-102",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 106",
+      "image": "/assets/uploads/1795769864163-r8dd-whatsapp-image-2026-11-26-at-15-57-30.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "Dokumentasi lapangan 106 - WhatsApp Image 2026 11 26 at 15.57.30",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769864476-103",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 107",
+      "image": "/assets/uploads/1795769864454-lsdm-whatsapp-image-2026-11-26-at-15-57-24.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 107 - WhatsApp Image 2026 11 26 at 15.57.24",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769864760-104",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 108",
+      "image": "/assets/uploads/1795769864745-45zl-whatsapp-image-2026-11-26-at-15-57-25.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 108 - WhatsApp Image 2026 11 26 at 15.57.25",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769864993-105",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 109",
+      "image": "/assets/uploads/1795769864988-581j-whatsapp-image-2026-11-26-at-15-55-45-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 109 - WhatsApp Image 2026 11 26 at 15.55.45 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769865231-106",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 110",
+      "image": "/assets/uploads/1795769865215-9ipu-whatsapp-image-2026-11-26-at-15-55-45.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 110 - WhatsApp Image 2026 11 26 at 15.55.45",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769865407-107",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 111",
+      "image": "/assets/uploads/1795769865402-zife-whatsapp-image-2026-11-26-at-15-57-22.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Dokumentasi lapangan 111 - WhatsApp Image 2026 11 26 at 15.57.22",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769865578-108",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 112",
+      "image": "/assets/uploads/1795769865562-m77d-whatsapp-image-2026-11-26-at-15-57-23.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "Dokumentasi lapangan 112 - WhatsApp Image 2026 11 26 at 15.57.23",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769865929-109",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 113",
+      "image": "/assets/uploads/1795769865911-rica-whatsapp-image-2026-11-26-at-15-55-43.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 113 - WhatsApp Image 2026 11 26 at 15.55.43",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769866156-110",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 114",
+      "image": "/assets/uploads/1795769866140-k8mm-whatsapp-image-2026-11-26-at-15-55-44-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 114 - WhatsApp Image 2026 11 26 at 15.55.44 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769866390-111",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 115",
+      "image": "/assets/uploads/1795769866385-6cnn-whatsapp-image-2026-11-26-at-15-55-44-2.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 115 - WhatsApp Image 2026 11 26 at 15.55.44 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769866617-112",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 116",
+      "image": "/assets/uploads/1795769866601-wa1d-whatsapp-image-2026-11-26-at-15-55-44.webp",
+      "width": 899,
+      "height": 1599,
+      "alt": "Dokumentasi lapangan 116 - WhatsApp Image 2026 11 26 at 15.55.44",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769866868-113",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 117",
+      "image": "/assets/uploads/1795769866854-eah4-whatsapp-image-2026-11-26-at-15-55-42.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 117 - WhatsApp Image 2026 11 26 at 15.55.42",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769867144-114",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 118",
+      "image": "/assets/uploads/1795769867137-n5sg-whatsapp-image-2026-11-26-at-15-55-43-1.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Dokumentasi lapangan 118 - WhatsApp Image 2026 11 26 at 15.55.43 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769867460-115",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 119",
+      "image": "/assets/uploads/1795769867455-rvoj-whatsapp-image-2026-11-26-at-15-55-42-1.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 119 - WhatsApp Image 2026 11 26 at 15.55.42 (1)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "foto-1795769867773-116",
+      "serviceId": "asphalt-hotmix",
+      "title": "Dokumentasi lapangan 120",
+      "image": "/assets/uploads/1795769867765-di81-whatsapp-image-2026-11-26-at-15-55-42-2.webp",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Dokumentasi lapangan 120 - WhatsApp Image 2026 11 26 at 15.55.42 (2)",
+      "caption": "Foto dokumentasi kegiatan lapangan."
+    },
+    {
+      "id": "beranda-1795769659527",
+      "serviceId": "asphalt-hotmix",
+      "title": "Pengaspalan area",
+      "image": "/assets/uploads/1795769659522-js6d-whatsapp-image-2026-11-26-at-16-01-23.webp",
+      "width": 1599,
+      "height": 899,
+      "alt": "Pekerja dan alat pemadat di area pengaspalan, arsip PJP 198",
+      "caption": "Pengaspalan area"
+    },
+    {
+      "id": "beranda-1795769626456",
+      "serviceId": "asphalt-hotmix",
+      "title": "Pemadatan aspal",
+      "image": "/assets/uploads/1795769626450-ugm5-whatsapp-image-2026-11-26-at-15-47-50-1.webp",
+      "width": 1080,
+      "height": 810,
+      "alt": "Alat pemadat Sakai pada permukaan jalan aspal, arsip PJP 142",
+      "caption": "Pemadatan aspal"
+    },
+    {
+      "id": "beranda-1795769617198",
+      "serviceId": "asphalt-hotmix",
+      "title": "Pekerjaan di lapangan",
+      "image": "/assets/uploads/1795769617191-270g-whatsapp-image-2026-11-26-at-15-51-45.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Tim lapangan mengerjakan permukaan aspal dengan alat perata, arsip PJP 035",
+      "caption": "Pekerjaan di lapangan"
+    },
+    {
+      "id": "beranda-1795769610990",
+      "serviceId": "asphalt-hotmix",
+      "title": "Permukaan jalan",
+      "image": "/assets/uploads/1795769610985-shtd-whatsapp-image-2026-11-26-at-15-51-45-1.webp",
+      "width": 1280,
+      "height": 960,
+      "alt": "Permukaan jalan aspal di antara pepohonan, dokumentasi asli PJP arsip 112",
+      "caption": "Permukaan jalan"
+    }
+  ],
+  "editorialSelection": [
+    {
+      "id": "ed-1",
+      "photoId": "beranda-1795769610990",
+      "label": "Permukaan jalan",
+      "alt": "Permukaan jalan aspal di antara pepohonan, dokumentasi asli PJP arsip 112",
+      "position": "50% 57%"
+    },
+    {
+      "id": "ed-2",
+      "photoId": "beranda-1795769617198",
+      "label": "Pekerjaan di lapangan",
+      "alt": "Tim lapangan mengerjakan permukaan aspal dengan alat perata, arsip PJP 035",
+      "position": "50% 50%"
+    },
+    {
+      "id": "ed-3",
+      "photoId": "beranda-1795769626456",
+      "label": "Pemadatan aspal",
+      "alt": "Alat pemadat Sakai pada permukaan jalan aspal, arsip PJP 142",
+      "position": "50% 58%"
+    },
+    {
+      "id": "ed-4",
+      "photoId": "beranda-1795769659527",
+      "label": "Pengaspalan area",
+      "alt": "Pekerja dan alat pemadat di area pengaspalan, arsip PJP 198",
+      "position": "50% 50%"
+    }
+  ],
+  "contact": {
+    "whatsappNumber": "6288221189557",
+    "whatsappDisplay": "088221189557",
+    "instagramUsername": "@pengaspalanmedan_cvcamar",
+    "instagramUrl": "https://www.instagram.com/pengaspalanmedan_cvcamar?dmpr=MW01ejJkNmYzbjN5ZQ==",
+    "address": "Jl. Balai Desa No.14, Polonia, Kec. Medan Polonia, Kota Medan, Sumatera Utara 20152",
+    "mapsEmbedUrl": "https://www.google.com/maps?q=Jl.+Balai+Desa+No.14,+Polonia,+Kec.+Medan+Polonia,+Kota+Medan,+Sumatera+Utara+20152&output=embed",
+    "mapsLinkUrl": "https://www.google.com/maps/search/?api=1&query=Jasa+Pengaspalan+CV.+Camar+Cemerlang+Jl.+Balai+Desa+No.14+Polonia+Medan"
+  },
+  "siteContent": {
+    "brandNameFirst": "CV CAMAR CERMELANG",
+    "brandNameStrong": "Jasa pengaspalan cv camar cemerlang",
+    "heroKicker": "JASA PENGASPALAN CV CAMAR CERMELANG",
+    "heroTitleLine1": "Pengaspalan dan",
+    "heroTitleLine2": "konstruksi jalan",
+    "heroDescription": "Jasa pengaspalan CV Camar Cermelang melayani pengaspalan hotmix dan pemasangan paving block. Ceritakan kondisi lokasi dan rencana Anda.",
+    "heroImage": "/assets/uploads/1795769292872-h1uj-whatsapp-image-2026-11-26-at-15-51-44.webp",
+    "heroImageAlt": "Area jalan akses dengan permukaan beraspal.",
+    "servicesKicker": "01 / LAYANAN",
+    "servicesTitleLine1": "Pekerjaan yang",
+    "servicesTitleLine2": "kami tangani.",
+    "servicesDescription": "Setiap lokasi punya kebutuhan yang berbeda. Kami menyesuaikan jenis pekerjaan dengan kondisi di lapangan.",
+    "aboutKicker": "02 / TENTANG KAMI",
+    "aboutTitleNormal": "Kami mulai dari ",
+    "aboutTitleItalic": "kondisi lapangan.",
+    "aboutDescription": "Kami mulai dengan memahami kondisi jalan dan lahan, beban kendaraan, serta aliran air. Setelah itu, kami bahas cara pengerjaan yang sesuai dengan kebutuhan Anda.",
+    "aboutImage": "/assets/uploads/1795769576879-ns85-whatsapp-image-2026-11-26-at-15-47-16-1.webp",
+    "aboutImageAlt": "Pemadatan jalan menggunakan road roller.",
+    "aboutFacts": [
+      {
+        "number": "01",
+        "text": "Mengenali kondisi lokasi"
+      },
+      {
+        "number": "02",
+        "text": "Membahas cara pengerjaan"
+      },
+      {
+        "number": "03",
+        "text": "Menjaga komunikasi selama pekerjaan"
+      }
+    ],
+    "editorialTitleLine1": "Pengaspalan.",
+    "editorialTitleLine2": "Dari dekat.",
+    "editorialSubtitle1": "Dokumentasi pekerjaan jalan.",
+    "editorialSubtitle2": "Permukaan, proses, dan orang-orang di lapangan. Pilihan dokumentasi asli CV Camar Cermelang.",
+    "consultationTitleLine1": "Mulai dari",
+    "consultationTitleLine2": "kondisi lokasi.",
+    "consultationDescription": "Ceritakan pekerjaan yang Anda butuhkan. Kita bahas kondisi lapangan dan rencana pengerjaannya bersama.",
+    "galleryTitleNormal": "Galeri ",
+    "galleryTitleItalic": "Proyek.",
+    "galleryDescription": "Arsip dokumentasi pekerjaan di lapangan. Pilih jenis pekerjaan atau telusuri seluruh foto yang tersedia.",
+    "galleryNote": "Arsip dokumentasi pekerjaan jalan. Informasi lokasi, waktu pengerjaan, dan rincian teknis tiap foto belum dicantumkan.",
+    "footerDescription": "Jasa pengaspalan CV Camar Cermelang."
+  }
+}
