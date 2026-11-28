@@ -3,6 +3,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { SiteHeader } from './SiteHeader'
 import { SiteFooter } from './SiteFooter'
 import { EditorialGallery } from './components/EditorialGallery'
+import { ServiceDetails } from './components/ServiceDetails'
 import { SERVICE_ILLUSTRATIONS } from './data/serviceIllustrations'
 import { useSiteMotion } from './motion/useSiteMotion'
 import { useCms } from './cms/CmsContext'
@@ -126,6 +127,8 @@ export const MinimalIndustrial: React.FC<Props> = ({ onOpenInquiry }) => {
             </div>
           </div>
         </section>
+
+        <ServiceDetails onOpenInquiry={onOpenInquiry} />
 
         <section id="tentang" tabIndex={-1} className="minimal-story" aria-labelledby="minimal-story-title">
           <div className="minimal-story__image">
